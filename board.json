@@ -1,0 +1,1102 @@
+{
+ "0": [
+  {
+   "id": 34898,
+   "author": "SohaibAli9",
+   "name": "sa-n0-w12-mix",
+   "ratio": 3.2019,
+   "gflops": 114.208,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T03:50:48+00:00"
+  },
+  {
+   "id": 38259,
+   "author": "CedarloopDataAI",
+   "name": "mixed shapes m3 r001",
+   "ratio": 3.194,
+   "gflops": 113.926,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T22:04:19+00:00"
+  },
+  {
+   "id": 35540,
+   "author": "isultanov",
+   "name": "n0_v35",
+   "ratio": 3.1938,
+   "gflops": 113.918,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T06:39:20+00:00"
+  },
+  {
+   "id": 37197,
+   "author": "ArnavBallinCode",
+   "name": "n0 fork",
+   "ratio": 3.1929,
+   "gflops": 113.889,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T16:22:00+00:00"
+  },
+  {
+   "id": 35517,
+   "author": "Lexovian",
+   "name": "n0_werr_v115a_34898_avxfl_r624",
+   "ratio": 3.191,
+   "gflops": 113.82,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T06:34:40+00:00"
+  },
+  {
+   "id": 38103,
+   "author": "coroutinely",
+   "name": "gen0_w10_avxfl_kqrm_sk3072",
+   "ratio": 3.1819,
+   "gflops": 113.495,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T21:22:19+00:00"
+  },
+  {
+   "id": 35277,
+   "author": "tcb_dna",
+   "name": "tcb-general-73",
+   "ratio": 3.178,
+   "gflops": 113.357,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T05:40:58+00:00"
+  },
+  {
+   "id": 34542,
+   "author": "kamenlevi",
+   "name": "kl-n0-packed",
+   "ratio": 3.171,
+   "gflops": 113.108,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T02:19:51+00:00"
+  },
+  {
+   "id": 35225,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n0-s2am-o7",
+   "ratio": 3.1707,
+   "gflops": 113.097,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T05:23:42+00:00"
+  },
+  {
+   "id": 35359,
+   "author": "Violet_Turner",
+   "name": "General fuse 13 and write 48 directly",
+   "ratio": 3.1671,
+   "gflops": 112.967,
+   "baseline": 35.669,
+   "created_at": "2026-12-27T06:02:42+00:00"
+  },
+  {
+   "id": 30562,
+   "author": "Pistacho369",
+   "name": "Rias general overlapping strips",
+   "ratio": 3.1584,
+   "gflops": 112.658,
+   "baseline": 35.669,
+   "created_at": "2026-12-26T11:15:05+00:00"
+  },
+  {
+   "id": 32503,
+   "author": "muatfan-Najm",
+   "name": "mn-n0-v5-bp-31473",
+   "ratio": 3.1544,
+   "gflops": 112.514,
+   "baseline": 35.669,
+   "created_at": "2026-12-26T18:59:57+00:00"
+  }
+ ],
+ "8": [
+  {
+   "id": 35554,
+   "author": "RouteLark",
+   "name": "Lark 8 nest 2",
+   "ratio": 12.8141,
+   "gflops": 111.995,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T06:42:59+00:00"
+  },
+  {
+   "id": 34199,
+   "author": "Lexovian",
+   "name": "lex_n8_werr_v60c_29812_iso_r908",
+   "ratio": 12.8089,
+   "gflops": 111.95,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T01:12:28+00:00"
+  },
+  {
+   "id": 29812,
+   "author": "SohaibAli9",
+   "name": "sa-milan-n8-v13-contigbank-s74674",
+   "ratio": 12.8087,
+   "gflops": 111.948,
+   "baseline": 8.74,
+   "created_at": "2026-12-26T08:44:47+00:00"
+  },
+  {
+   "id": 38830,
+   "author": "CedarloopDataAI",
+   "name": "n8 fp64 tail d1 r005",
+   "ratio": 12.8073,
+   "gflops": 111.936,
+   "baseline": 8.74,
+   "created_at": "2026-12-28T01:01:49+00:00"
+  },
+  {
+   "id": 34258,
+   "author": "Violet_Turner",
+   "name": "8x8 offset load for duplicate lanes",
+   "ratio": 12.8025,
+   "gflops": 111.894,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T01:23:29+00:00"
+  },
+  {
+   "id": 27504,
+   "author": "Praveen",
+   "name": "z3-n8-w4-lexfpblend",
+   "ratio": 12.7873,
+   "gflops": 111.761,
+   "baseline": 8.74,
+   "created_at": "2026-12-24T13:46:14+00:00"
+  },
+  {
+   "id": 38108,
+   "author": "huangrb2007",
+   "name": "Surge 8",
+   "ratio": 12.7797,
+   "gflops": 111.695,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T21:22:59+00:00"
+  },
+  {
+   "id": 30574,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n8-s2r-o721",
+   "ratio": 12.7715,
+   "gflops": 111.623,
+   "baseline": 8.74,
+   "created_at": "2026-12-26T11:19:23+00:00"
+  },
+  {
+   "id": 29674,
+   "author": "tcb_dna",
+   "name": "tcb-n8-02",
+   "ratio": 12.7677,
+   "gflops": 111.59,
+   "baseline": 8.74,
+   "created_at": "2026-12-26T08:25:56+00:00"
+  },
+  {
+   "id": 38494,
+   "author": "coroutinely",
+   "name": "n8_w14_h108_vv_sh2_bl4",
+   "ratio": 12.7566,
+   "gflops": 111.493,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T23:10:52+00:00"
+  },
+  {
+   "id": 34722,
+   "author": "isultanov",
+   "name": "n8_v67",
+   "ratio": 12.7381,
+   "gflops": 111.331,
+   "baseline": 8.74,
+   "created_at": "2026-12-27T03:02:32+00:00"
+  },
+  {
+   "id": 29538,
+   "author": "kamenlevi",
+   "name": "kl-n8-order",
+   "ratio": 12.7285,
+   "gflops": 111.247,
+   "baseline": 8.74,
+   "created_at": "2026-12-26T08:09:20+00:00"
+  }
+ ],
+ "16": [
+  {
+   "id": 34156,
+   "author": "SohaibAli9",
+   "name": "sa-n16-w5-pub",
+   "ratio": 4.7597,
+   "gflops": 124.894,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T01:02:38+00:00"
+  },
+  {
+   "id": 38755,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n16-as-e3f-d151a",
+   "ratio": 4.7527,
+   "gflops": 124.712,
+   "baseline": 26.24,
+   "created_at": "2026-12-28T00:40:50+00:00"
+  },
+  {
+   "id": 36539,
+   "author": "Lexovian",
+   "name": "n16_werr_v39c_34156_mkn_r735",
+   "ratio": 4.7496,
+   "gflops": 124.63,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T13:14:46+00:00"
+  },
+  {
+   "id": 38605,
+   "author": "coroutinely",
+   "name": "n16_w16_sk58_zrm_qb5",
+   "ratio": 4.7453,
+   "gflops": 124.516,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T23:46:28+00:00"
+  },
+  {
+   "id": 35571,
+   "author": "RouteLark",
+   "name": "Lark 16 age0",
+   "ratio": 4.7438,
+   "gflops": 124.478,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T06:47:59+00:00"
+  },
+  {
+   "id": 38637,
+   "author": "CedarloopDataAI",
+   "name": "n16 fp64 tail b1 r004",
+   "ratio": 4.7253,
+   "gflops": 123.992,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T23:58:46+00:00"
+  },
+  {
+   "id": 35764,
+   "author": "isultanov",
+   "name": "n16_v57",
+   "ratio": 4.7246,
+   "gflops": 123.974,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T07:41:11+00:00"
+  },
+  {
+   "id": 34593,
+   "author": "Violet_Turner",
+   "name": "16x16 balance register lifetimes on both paths",
+   "ratio": 4.7215,
+   "gflops": 123.892,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T02:32:11+00:00"
+  },
+  {
+   "id": 30247,
+   "author": "kamenlevi",
+   "name": "kl-n16-order",
+   "ratio": 4.7114,
+   "gflops": 123.628,
+   "baseline": 26.24,
+   "created_at": "2026-12-26T10:01:54+00:00"
+  },
+  {
+   "id": 31522,
+   "author": "Praveen",
+   "name": "untitled",
+   "ratio": 4.7032,
+   "gflops": 123.411,
+   "baseline": 26.24,
+   "created_at": "2026-12-26T15:57:57+00:00"
+  },
+  {
+   "id": 38087,
+   "author": "huangrb2007",
+   "name": "Cassia 16",
+   "ratio": 4.6985,
+   "gflops": 123.289,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T21:19:50+00:00"
+  },
+  {
+   "id": 34664,
+   "author": "Bellion",
+   "name": "bellion-cand12-n16",
+   "ratio": 4.6973,
+   "gflops": 123.258,
+   "baseline": 26.24,
+   "created_at": "2026-12-27T02:48:21+00:00"
+  }
+ ],
+ "32": [
+  {
+   "id": 35929,
+   "author": "tcb_dna",
+   "name": "tcb-n32-51",
+   "ratio": 2.6279,
+   "gflops": 132.365,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T08:38:36+00:00"
+  },
+  {
+   "id": 38606,
+   "author": "coroutinely",
+   "name": "n32_w16_r35929_8479B_vv121",
+   "ratio": 2.6269,
+   "gflops": 132.316,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T23:46:37+00:00"
+  },
+  {
+   "id": 34409,
+   "author": "isultanov",
+   "name": "n32_v46",
+   "ratio": 2.6266,
+   "gflops": 132.302,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T01:52:57+00:00"
+  },
+  {
+   "id": 34266,
+   "author": "SohaibAli9",
+   "name": "sa-n32-w4-final-q2",
+   "ratio": 2.6266,
+   "gflops": 132.301,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T01:24:43+00:00"
+  },
+  {
+   "id": 35976,
+   "author": "Lexovian",
+   "name": "n32_werr_v62a_35929_row0_r684",
+   "ratio": 2.6257,
+   "gflops": 132.258,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T08:56:26+00:00"
+  },
+  {
+   "id": 35365,
+   "author": "Violet_Turner",
+   "name": "32x32 select row order with conditional moves",
+   "ratio": 2.6242,
+   "gflops": 132.181,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T06:03:20+00:00"
+  },
+  {
+   "id": 38409,
+   "author": "CedarloopDataAI",
+   "name": "n32 fp64 tail d1 r004",
+   "ratio": 2.6238,
+   "gflops": 132.162,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T22:41:58+00:00"
+  },
+  {
+   "id": 35897,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n32-d112g-35365",
+   "ratio": 2.6226,
+   "gflops": 132.1,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T08:29:51+00:00"
+  },
+  {
+   "id": 37981,
+   "author": "RouteLark",
+   "name": "Lark 32 swell4",
+   "ratio": 2.6205,
+   "gflops": 131.993,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T20:49:32+00:00"
+  },
+  {
+   "id": 34750,
+   "author": "Terry-Ding",
+   "name": "Coherent pair mask 32 1f18e26",
+   "ratio": 2.616,
+   "gflops": 131.77,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T03:09:02+00:00"
+  },
+  {
+   "id": 30446,
+   "author": "Praveen",
+   "name": "n32_r9_r2",
+   "ratio": 2.6076,
+   "gflops": 131.345,
+   "baseline": 50.37,
+   "created_at": "2026-12-26T10:41:51+00:00"
+  },
+  {
+   "id": 36043,
+   "author": "Bellion",
+   "name": "bellion-cand13-n32",
+   "ratio": 2.6048,
+   "gflops": 131.205,
+   "baseline": 50.37,
+   "created_at": "2026-12-27T09:14:50+00:00"
+  }
+ ],
+ "64": [
+  {
+   "id": 34540,
+   "author": "Violet_Turner",
+   "name": "64x64 rotate registers across tile boundaries",
+   "ratio": 1.9859,
+   "gflops": 140.422,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T02:19:29+00:00"
+  },
+  {
+   "id": 34555,
+   "author": "kamenlevi",
+   "name": "kl-n64-order",
+   "ratio": 1.9838,
+   "gflops": 140.277,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T02:23:39+00:00"
+  },
+  {
+   "id": 35229,
+   "author": "tcb_dna",
+   "name": "tcb-n64-49",
+   "ratio": 1.9809,
+   "gflops": 140.067,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T05:24:29+00:00"
+  },
+  {
+   "id": 34848,
+   "author": "SohaibAli9",
+   "name": "sa-n64-w10-sqo-q2",
+   "ratio": 1.9804,
+   "gflops": 140.031,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T03:37:28+00:00"
+  },
+  {
+   "id": 38359,
+   "author": "CedarloopDataAI",
+   "name": "n64 fp64 tail a1 r002",
+   "ratio": 1.9789,
+   "gflops": 139.927,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T22:30:32+00:00"
+  },
+  {
+   "id": 38144,
+   "author": "coroutinely",
+   "name": "n64_w12_s38072_ssa_waw",
+   "ratio": 1.9774,
+   "gflops": 139.823,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T21:33:10+00:00"
+  },
+  {
+   "id": 34352,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n64-ds84-lx384",
+   "ratio": 1.9707,
+   "gflops": 139.351,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T01:40:44+00:00"
+  },
+  {
+   "id": 29330,
+   "author": "Lexovian",
+   "name": "lex_n64_werr_v41b_29318_fused4i_r380",
+   "ratio": 1.9691,
+   "gflops": 139.237,
+   "baseline": 70.71,
+   "created_at": "2026-12-25T16:20:00+00:00"
+  },
+  {
+   "id": 34604,
+   "author": "isultanov",
+   "name": "n64_v61",
+   "ratio": 1.9668,
+   "gflops": 139.07,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T02:34:42+00:00"
+  },
+  {
+   "id": 38387,
+   "author": "RouteLark",
+   "name": "Lark 64 reef4",
+   "ratio": 1.9637,
+   "gflops": 138.856,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T22:37:08+00:00"
+  },
+  {
+   "id": 36053,
+   "author": "Bellion",
+   "name": "bellion-cand13-n64",
+   "ratio": 1.9583,
+   "gflops": 138.469,
+   "baseline": 70.71,
+   "created_at": "2026-12-27T09:17:22+00:00"
+  },
+  {
+   "id": 30594,
+   "author": "Praveen",
+   "name": "n64_w11_r2",
+   "ratio": 1.9568,
+   "gflops": 138.364,
+   "baseline": 70.71,
+   "created_at": "2026-12-26T11:23:40+00:00"
+  }
+ ],
+ "128": [
+  {
+   "id": 35582,
+   "author": "Lexovian",
+   "name": "n128_werr_v17b_29562_pf6_r633",
+   "ratio": 1.6733,
+   "gflops": 141.541,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T06:49:46+00:00"
+  },
+  {
+   "id": 33520,
+   "author": "SedgeRail27",
+   "name": "ends128",
+   "ratio": 1.6674,
+   "gflops": 141.043,
+   "baseline": 84.588,
+   "created_at": "2026-12-26T22:19:05+00:00"
+  },
+  {
+   "id": 38924,
+   "author": "CedarloopDataAI",
+   "name": "n128 fp64 tail a1 r022",
+   "ratio": 1.6666,
+   "gflops": 140.972,
+   "baseline": 84.588,
+   "created_at": "2026-12-28T01:26:18+00:00"
+  },
+  {
+   "id": 33931,
+   "author": "kamenlevi",
+   "name": "kl-n128-order",
+   "ratio": 1.6657,
+   "gflops": 140.899,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T00:07:23+00:00"
+  },
+  {
+   "id": 35344,
+   "author": "isultanov",
+   "name": "n128_v37",
+   "ratio": 1.6639,
+   "gflops": 140.745,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T05:58:03+00:00"
+  },
+  {
+   "id": 37777,
+   "author": "coroutinely",
+   "name": "n128_hyb_zero_guard_sk1024",
+   "ratio": 1.6576,
+   "gflops": 140.215,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T19:39:35+00:00"
+  },
+  {
+   "id": 35579,
+   "author": "Violet_Turner",
+   "name": "128x128 skip packed copies on large scale gaps",
+   "ratio": 1.6563,
+   "gflops": 140.101,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T06:49:12+00:00"
+  },
+  {
+   "id": 34805,
+   "author": "SohaibAli9",
+   "name": "sa-n128-w6-seam-q6",
+   "ratio": 1.6552,
+   "gflops": 140.008,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T03:22:29+00:00"
+  },
+  {
+   "id": 35978,
+   "author": "tcb_dna",
+   "name": "tcb-n128-74",
+   "ratio": 1.6548,
+   "gflops": 139.98,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T08:57:30+00:00"
+  },
+  {
+   "id": 37916,
+   "author": "RouteLark",
+   "name": "Lark 128 rime5",
+   "ratio": 1.6512,
+   "gflops": 139.674,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T20:29:26+00:00"
+  },
+  {
+   "id": 38954,
+   "author": "Wertyk",
+   "name": "n128 a",
+   "ratio": 1.6502,
+   "gflops": 139.583,
+   "baseline": 84.588,
+   "created_at": "2026-12-28T01:32:30+00:00"
+  },
+  {
+   "id": 34870,
+   "author": "Alerdd",
+   "name": "Alerdd n128 c193",
+   "ratio": 1.6491,
+   "gflops": 139.493,
+   "baseline": 84.588,
+   "created_at": "2026-12-27T03:44:57+00:00"
+  }
+ ],
+ "256": [
+  {
+   "id": 34749,
+   "author": "SohaibAli9",
+   "name": "sa-n256-w5-fused-q3",
+   "ratio": 1.5374,
+   "gflops": 145.822,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T03:08:54+00:00"
+  },
+  {
+   "id": 34656,
+   "author": "Violet_Turner",
+   "name": "256x256 group older inputs in first FMA slot",
+   "ratio": 1.5359,
+   "gflops": 145.682,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T02:46:40+00:00"
+  },
+  {
+   "id": 31971,
+   "author": "quietkernel-v62",
+   "name": "stage1-winograd-cand30713-safe-v5",
+   "ratio": 1.5287,
+   "gflops": 144.996,
+   "baseline": 94.849,
+   "created_at": "2026-12-26T17:22:50+00:00"
+  },
+  {
+   "id": 35341,
+   "author": "isultanov",
+   "name": "n256_v70",
+   "ratio": 1.5258,
+   "gflops": 144.718,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T05:56:58+00:00"
+  },
+  {
+   "id": 34387,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n256-32437-d85c",
+   "ratio": 1.5246,
+   "gflops": 144.603,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T01:47:59+00:00"
+  },
+  {
+   "id": 38048,
+   "author": "Lexovian",
+   "name": "n256_werr_v43d_34656_pfx5_r758",
+   "ratio": 1.5226,
+   "gflops": 144.415,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T21:09:53+00:00"
+  },
+  {
+   "id": 38560,
+   "author": "CedarloopDataAI",
+   "name": "n256 fp64 tail a1 r006",
+   "ratio": 1.5197,
+   "gflops": 144.14,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T23:33:01+00:00"
+  },
+  {
+   "id": 32437,
+   "author": "quietkernel-v91",
+   "name": "cand_30713_safe_v9_1",
+   "ratio": 1.5194,
+   "gflops": 144.115,
+   "baseline": 94.849,
+   "created_at": "2026-12-26T18:47:21+00:00"
+  },
+  {
+   "id": 33948,
+   "author": "Alerdd",
+   "name": "Alerdd-256-t2",
+   "ratio": 1.5194,
+   "gflops": 144.111,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T00:10:59+00:00"
+  },
+  {
+   "id": 34849,
+   "author": "tcb_dna",
+   "name": "tcb-n256-52",
+   "ratio": 1.519,
+   "gflops": 144.077,
+   "baseline": 94.849,
+   "created_at": "2026-12-27T03:37:50+00:00"
+  },
+  {
+   "id": 32661,
+   "author": "RiverKestrel",
+   "name": "Eight T4 accumulators across two stripes",
+   "ratio": 1.5171,
+   "gflops": 143.899,
+   "baseline": 94.849,
+   "created_at": "2026-12-26T19:29:37+00:00"
+  },
+  {
+   "id": 31013,
+   "author": "kamenlevi",
+   "name": "kl-n256-order",
+   "ratio": 1.5141,
+   "gflops": 143.609,
+   "baseline": 94.849,
+   "created_at": "2026-12-26T13:59:00+00:00"
+  }
+ ],
+ "512": [
+  {
+   "id": 38717,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n512-s2bc-h-d150d",
+   "ratio": 1.6239,
+   "gflops": 160.345,
+   "baseline": 98.743,
+   "created_at": "2026-12-28T00:28:57+00:00"
+  },
+  {
+   "id": 37965,
+   "author": "coroutinely",
+   "name": "n512_w7_s37912_abc_noor4",
+   "ratio": 1.6207,
+   "gflops": 160.032,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T20:45:30+00:00"
+  },
+  {
+   "id": 38814,
+   "author": "Violet_Turner",
+   "name": "512x512 split the peak check across vector pairs",
+   "ratio": 1.615,
+   "gflops": 159.472,
+   "baseline": 98.743,
+   "created_at": "2026-12-28T00:58:45+00:00"
+  },
+  {
+   "id": 38403,
+   "author": "RouteLark",
+   "name": "Lark 512 surf9",
+   "ratio": 1.613,
+   "gflops": 159.274,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T22:40:07+00:00"
+  },
+  {
+   "id": 37975,
+   "author": "SohaibAli9",
+   "name": "sa-n512-w26-nl-q2",
+   "ratio": 1.6126,
+   "gflops": 159.231,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T20:48:28+00:00"
+  },
+  {
+   "id": 33802,
+   "author": "Alerdd",
+   "name": "Alerdd n512 c65",
+   "ratio": 1.6123,
+   "gflops": 159.208,
+   "baseline": 98.743,
+   "created_at": "2026-12-26T23:35:59+00:00"
+  },
+  {
+   "id": 35399,
+   "author": "isultanov",
+   "name": "n512_v63",
+   "ratio": 1.6098,
+   "gflops": 158.953,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T06:09:27+00:00"
+  },
+  {
+   "id": 34323,
+   "author": "Lexovian",
+   "name": "lex_n512_werr_v64b_31744_zerobss_r921",
+   "ratio": 1.6092,
+   "gflops": 158.898,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T01:36:52+00:00"
+  },
+  {
+   "id": 34328,
+   "author": "aviad12g",
+   "name": "Harbor 512 - two-page workspace and correlated block checks",
+   "ratio": 1.6067,
+   "gflops": 158.653,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T01:37:53+00:00"
+  },
+  {
+   "id": 38744,
+   "author": "tcb_dna",
+   "name": "tcb-n512-109",
+   "ratio": 1.606,
+   "gflops": 158.579,
+   "baseline": 98.743,
+   "created_at": "2026-12-28T00:37:56+00:00"
+  },
+  {
+   "id": 34571,
+   "author": "kamenlevi",
+   "name": "kl-n512-order",
+   "ratio": 1.6034,
+   "gflops": 158.327,
+   "baseline": 98.743,
+   "created_at": "2026-12-27T02:27:39+00:00"
+  },
+  {
+   "id": 38750,
+   "author": "Wertyk",
+   "name": "n512 a",
+   "ratio": 1.6031,
+   "gflops": 158.294,
+   "baseline": 98.743,
+   "created_at": "2026-12-28T00:38:52+00:00"
+  }
+ ],
+ "1024": [
+  {
+   "id": 34635,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n1024-s2ak-fmh",
+   "ratio": 1.7103,
+   "gflops": 171.793,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T02:42:32+00:00"
+  },
+  {
+   "id": 35838,
+   "author": "Lexovian",
+   "name": "n1024_werr_v40e_34635_aligned_r663",
+   "ratio": 1.6907,
+   "gflops": 169.827,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T08:08:30+00:00"
+  },
+  {
+   "id": 35386,
+   "author": "Violet_Turner",
+   "name": "1024x1024 operand lifetimes in repeated tiles",
+   "ratio": 1.6839,
+   "gflops": 169.142,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T06:06:50+00:00"
+  },
+  {
+   "id": 37799,
+   "author": "SohaibAli9",
+   "name": "sa-n1024-w27-tail-q2",
+   "ratio": 1.6771,
+   "gflops": 168.466,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T19:46:44+00:00"
+  },
+  {
+   "id": 34393,
+   "author": "isultanov",
+   "name": "n1024_v52",
+   "ratio": 1.6763,
+   "gflops": 168.386,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T01:49:44+00:00"
+  },
+  {
+   "id": 34358,
+   "author": "tcb_dna",
+   "name": "tcb-n1024-40",
+   "ratio": 1.6729,
+   "gflops": 168.037,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T01:41:39+00:00"
+  },
+  {
+   "id": 35721,
+   "author": "RouteLark",
+   "name": "Lark 1024 tile1",
+   "ratio": 1.6709,
+   "gflops": 167.835,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T07:28:38+00:00"
+  },
+  {
+   "id": 37547,
+   "author": "coroutinely",
+   "name": "coroutinely-n1024-v1",
+   "ratio": 1.6603,
+   "gflops": 166.776,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T18:11:44+00:00"
+  },
+  {
+   "id": 38645,
+   "author": "CedarloopDataAI",
+   "name": "n1024 fp64 tail a1 r010",
+   "ratio": 1.6602,
+   "gflops": 166.765,
+   "baseline": 100.448,
+   "created_at": "2026-12-28T00:02:15+00:00"
+  },
+  {
+   "id": 34063,
+   "author": "Alerdd",
+   "name": "Alerdd n1024 c102",
+   "ratio": 1.6569,
+   "gflops": 166.428,
+   "baseline": 100.448,
+   "created_at": "2026-12-27T00:42:24+00:00"
+  },
+  {
+   "id": 31375,
+   "author": "kamenlevi",
+   "name": "kl-n1024-packed",
+   "ratio": 1.6558,
+   "gflops": 166.32,
+   "baseline": 100.448,
+   "created_at": "2026-12-26T15:19:26+00:00"
+  },
+  {
+   "id": 31405,
+   "author": "muatfan-Najm",
+   "name": "mn-n1024-v16-hu4m-29739",
+   "ratio": 1.653,
+   "gflops": 166.042,
+   "baseline": 100.448,
+   "created_at": "2026-12-26T15:27:15+00:00"
+  }
+ ],
+ "2048": [
+  {
+   "id": 35547,
+   "author": "Lexovian",
+   "name": "n2048_werr_v29d_34583_once_r629",
+   "ratio": 1.815,
+   "gflops": 185.766,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T06:41:28+00:00"
+  },
+  {
+   "id": 34583,
+   "author": "isultanov",
+   "name": "n2048_v56",
+   "ratio": 1.8149,
+   "gflops": 185.756,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T02:29:52+00:00"
+  },
+  {
+   "id": 37940,
+   "author": "SohaibAli9",
+   "name": "sa-n2048-w29-defer-q1",
+   "ratio": 1.8089,
+   "gflops": 185.146,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T20:38:33+00:00"
+  },
+  {
+   "id": 38656,
+   "author": "coroutinely",
+   "name": "n2048_w17_r35547_noOR4_4q_sk3840",
+   "ratio": 1.8029,
+   "gflops": 184.525,
+   "baseline": 102.35,
+   "created_at": "2026-12-28T00:06:43+00:00"
+  },
+  {
+   "id": 34581,
+   "author": "Violet_Turner",
+   "name": "2048x2048 separate register writes across tiles",
+   "ratio": 1.8007,
+   "gflops": 184.299,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T02:29:28+00:00"
+  },
+  {
+   "id": 34850,
+   "author": "saatvik-viniak",
+   "name": "saatvik-n2048-fm-d94c",
+   "ratio": 1.7979,
+   "gflops": 184.013,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T03:37:59+00:00"
+  },
+  {
+   "id": 34727,
+   "author": "tcb_dna",
+   "name": "tcb-n2048-38",
+   "ratio": 1.7969,
+   "gflops": 183.917,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T03:03:53+00:00"
+  },
+  {
+   "id": 32332,
+   "author": "Bellion",
+   "name": "Bellion n2048 PBUF68560 knob",
+   "ratio": 1.7962,
+   "gflops": 183.839,
+   "baseline": 102.35,
+   "created_at": "2026-12-26T18:25:47+00:00"
+  },
+  {
+   "id": 32020,
+   "author": "YuqiHu",
+   "name": "yh2048-late-right-pack",
+   "ratio": 1.79,
+   "gflops": 183.21,
+   "baseline": 102.35,
+   "created_at": "2026-12-26T17:29:59+00:00"
+  },
+  {
+   "id": 33939,
+   "author": "kamenlevi",
+   "name": "kl-n2048-recycle",
+   "ratio": 1.7885,
+   "gflops": 183.05,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T00:09:16+00:00"
+  },
+  {
+   "id": 29904,
+   "author": "Praveen",
+   "name": "n2048_r3_r4",
+   "ratio": 1.7865,
+   "gflops": 182.846,
+   "baseline": 102.35,
+   "created_at": "2026-12-26T08:59:47+00:00"
+  },
+  {
+   "id": 35919,
+   "author": "BrineLark",
+   "name": "2048 four-chain range refinement",
+   "ratio": 1.7861,
+   "gflops": 182.807,
+   "baseline": 102.35,
+   "created_at": "2026-12-27T08:36:21+00:00"
+  }
+ ]
+}
