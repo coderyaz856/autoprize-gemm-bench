@@ -1,0 +1,30 @@
+name: run
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  run:
+    strategy:
+      fail-fast: false
+      matrix: { slot: [1, 2, 3, 4, 5, 6, 7, 8] }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 150
+    steps:
+      - name: keep only Zen 3 machines
+        id: cpu
+        run: if grep -qE 'model name.*EPYC 7[0-9A-Z]*3 ' /proc/cpuinfo; then echo zen3=yes >> "$GITHUB_OUTPUT"; fi
+      - name: run the encrypted package
+        if: steps.cpu.outputs.zen3 == 'yes'
+        env: { TOKEN: "${{ github.token }}", ID: "${{ github.run_id }}-${{ matrix.slot }}", REPO: "${{ github.repository }}" }
+        run: |
+          set -euo pipefail; umask 077; W=$RUNNER_TEMP/w; mkdir -p $W/k $W/p $W/r $W/x; U=https://x-access-token:$TOKEN@github.com/$REPO; unset TOKEN
+          git config --global user.name coderyaz856; git config --global user.email 90158594+coderyaz856@users.noreply.github.com; git config --global init.defaultBranch main
+          # a key pair that exists only on this machine; the package comes encrypted for it
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out $W/key.pem 2>/dev/null; openssl pkey -in $W/key.pem -pubout -out $W/k/key.pub
+          cd $W/k; git init -q; git add .; git commit -qm key; git push -q $U HEAD:refs/heads/k-$ID
+          for i in $(seq 120); do git ls-remote $U refs/heads/p-$ID | grep -q . && break; sleep 10; done
+          cd $W/p; git init -q; git fetch -q --depth 1 $U refs/heads/p-$ID; git checkout -q FETCH_HEAD
+          openssl pkeyutl -decrypt -inkey $W/key.pem -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in key.enc -out $W/s
+          openssl enc -d -aes-256-cbc -pbkdf2 -pass file:$W/s -in pack.enc | tar -xz -C $W/x
+          cd $W/x; bash job.sh > $W/out.txt 2>&1 || echo "job ended with an error" >> $W/out.txt
+          openssl rand -hex 32 > $W/s2; cd $W/r; gzip -c $W/out.txt | openssl enc -aes-256-cbc -pbkdf2 -pass file:$W/s2 -out out.enc; openssl pkeyutl -encrypt -pubin -inkey $W/x/results.pub -pkeyopt rsa_padding_mode:oaep -pkeyopt rsa_oaep_md:sha256 -in $W/s2 -out key.enc
+          git init -q; git add .; git commit -qm result; git push -q $U HEAD:refs/heads/r-$ID; echo done
