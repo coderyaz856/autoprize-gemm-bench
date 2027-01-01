@@ -1,0 +1,6 @@
+RES PAIR 64 ours_64_nf lead_06_38144_coroutinely -0.166 0.005 11204
+RES PAIR 64 ours_64_nf ours_64_v5 -0.000 0.004 11204
+RES PAIR 64 ours_64_nf lead_01_34540_Violet_Turner +0.444 0.005 11204
+RES PAIR 64 ours_64_v5 lead_06_38144_coroutinely -0.161 0.004 11204
+RES PAIR 64 ours_64_v5 lead_01_34540_Violet_Turner +0.446 0.004 11204
+RES PAIR 64 ours_64_v5 ours_64_nf +0.000 0.004 11204

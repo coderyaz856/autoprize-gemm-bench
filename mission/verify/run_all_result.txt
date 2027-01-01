@@ -1,0 +1,107 @@
+rect size 8: 60 tests, worst 8% of the limit, 0 over, 0 broken
+rect size 16: 60 tests, worst 8% of the limit, 0 over, 0 broken
+rect size 32: 60 tests, worst 8% of the limit, 0 over, 0 broken
+size 16: 5400 tests, worst 6.03e-06 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+rect size 64: 60 tests, worst 8% of the limit, 0 over, 0 broken
+size 8: 5400 tests, worst 1.15e-06 of 1e-04 (1 + 0.001 noise), 0 over the limit, 0 broken
+rect size 128: 60 tests, worst 8% of the limit, 0 over, 0 broken
+size 32: 5400 tests, worst 2.79e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 7x7x7: 5400 tests, worst 8.99e-07 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 13x13x13: 5400 tests, worst 2.84e-06 of 1e-04 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+size 15x15x15: 5400 tests, worst 3.31e-06 of 1e-04 (1e17 positive, near overflow), 0 over the limit, 0 broken
+size 23x23x23: 5400 tests, worst 8.04e-06 of 1e-04 (rows of A alternate sign, 0.9..1), 0 over the limit, 0 broken
+size 31x31x31: 5400 tests, worst 1.55e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 45x45x45: 5400 tests, worst 2.40e-05 of 1e-04 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+size 64: 5400 tests, worst 3.58e-05 of 1e-04 (row bias + small noise, both signs), 0 over the limit, 0 broken
+size 50x50x50: 5400 tests, worst 2.71e-05 of 1e-04 (row bias + small noise, both signs), 0 over the limit, 0 broken
+size 63x63x63: 5400 tests, worst 4.26e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 48x48x100: 5400 tests, worst 3.34e-05 of 1e-04 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+size 16x128x128: 5400 tests, worst 2.85e-05 of 1e-04 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+rect size 0: 60 tests, worst 8% of the limit, 0 over, 0 broken
+size 128x16x128: 5400 tests, worst 3.33e-05 of 1e-04 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+size 256: 200 tests, worst 2.73e-04 of 1e-03 (uniform 0.9..1), 0 over the limit, 0 broken
+size 100x100x100: 5400 tests, worst 3.17e-05 of 1e-04 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+size 512: 50 tests, worst 2.60e-04 of 1e-03 (uniform 0..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 3.59e-04 of 1e-03 (A in -1..-0.9, B in 0.9..1), 0 over the limit, 0 broken
+size 512: 50 tests, worst 6.82e-04 of 1e-03 (constants 1/3 and 0.7), 0 over the limit, 0 broken
+size 256: 200 tests, worst 4.04e-04 of 1e-03 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+size 128: 5400 tests, worst 5.19e-05 of 1e-04 (inner halves cancel, 0.9..1), 0 over the limit, 0 broken
+size 512: 50 tests, worst 2.78e-04 of 1e-03 (A 0..1, B -1..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 3.44e-06 of 1e-03 (one huge row in B), 0 over the limit, 0 broken
+size 512: 50 tests, worst 1.55e-06 of 1e-03 (one huge row in A), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 6.63e-04 of 2e-03 (uniform -1..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 9.51e-06 of 1e-03 (log-uniform 1e-6..1), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 6.09e-05 of 2e-03 (1 + 0.001 noise), 0 over the limit, 0 broken
+size 512: 50 tests, worst 2.24e-05 of 1e-03 (log-uniform 1e-6..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 1.73e-04 of 1e-03 (rank 2, positive), 0 over the limit, 0 broken
+size 512: 50 tests, worst 7.93e-05 of 1e-03 (A permutation), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 4.43e-04 of 2e-03 (A 0..1, B -1..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 2.51e-04 of 1e-03 (1e17 positive, near overflow), 0 over the limit, 0 broken
+size 512: 50 tests, worst 3.56e-04 of 1e-03 (cancelling pairs), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 2.04e-04 of 2e-03 (A permutation), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 3.35e-05 of 2e-03 (one huge column in A), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 5.04e-05 of 2e-03 (log-uniform 1e-6..1), 0 over the limit, 0 broken
+size 256: 200 tests, worst 3.92e-04 of 1e-03 (quadrant signs, 0.9..1), 0 over the limit, 0 broken
+size 512: 50 tests, worst 6.50e-07 of 1e-03 (corner block of A 3000 times larger), 0 over the limit, 0 broken
+size 512: 50 tests, worst 5.06e-04 of 1e-03 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+size 256: 200 tests, worst 2.56e-04 of 1e-03 (random mix of bias, signs and blocks), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 6.52e-04 of 2e-03 (cancelling pairs), 0 over the limit, 0 broken
+size 256: 200 tests, worst 3.25e-04 of 1e-03 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 4.79e-04 of 2e-03 (A = B transposed), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 6.51e-07 of 2e-03 (corner block of A 3000 times larger), 0 over the limit, 0 broken
+size 256: 160 tests, worst 1.28e-06 of 1e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+size 512: 50 tests, worst 5.64e-04 of 1e-03 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.45e-03 of 2e-03 (uniform -1000..1000), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 5.30e-04 of 2e-03 (uniform 0.99..1), 0 over the limit, 0 broken
+size 1024: 10 tests, worst 9.76e-04 of 2e-03 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 8.92e-04 of 2e-03 (A 0..1, B -1..1), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.59e-04 of 2e-03 (gaussian), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 9.67e-04 of 2e-03 (one huge row in A), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.41e-03 of 2e-03 (A 1e-4, B 1e4), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 8.89e-04 of 2e-03 (one huge column in B), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.51e-03 of 2e-03 (column scales 1e-3..1e3), 0 over the limit, 0 broken
+size 512: 40 tests, worst 8.57e-08 of 1e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.35e-04 of 2e-03 (sparse 10%), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 4.32e-04 of 2e-03 (A identity), 0 over the limit, 0 broken
+size 1024: 8 tests, worst 5.96e-08 of 2e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.30e-03 of 2e-03 (1e-15), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.45e-03 of 2e-03 (1e15), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 1.43e-03 of 2e-03 (A = B transposed), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 9.03e-04 of 2e-03 (B 0.9..1, A -1..1), 0 over the limit, 0 broken
+size 2048: 3 tests, worst 4.41e-04 of 2e-03 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 2048: 2 tests, worst 0.00e+00 of 2e-03 (), 0 over the limit, 0 broken
+size 2048: 2 tests, worst 3.80e-06 of 2e-03 (A 2^100, B 2^-100), 0 over the limit, 0 broken
+rect size 256: 60 tests, worst 8% of the limit, 0 over, 0 broken
+rect size 512: 60 tests, worst 8% of the limit, 0 over, 0 broken
+rect size 1024: 60 tests, worst 8% of the limit, 0 over, 0 broken
+rect size 2048: 60 tests, worst 28% of the limit, 0 over, 0 broken
+size 8: 54 tests, worst 8.80e-07 of 1e-04 (rows of A alternate sign, 0.9..1), 0 over the limit, 0 broken
+size 16: 54 tests, worst 4.02e-06 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 32: 54 tests, worst 1.21e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 64: 54 tests, worst 2.94e-05 of 1e-04 (rows of A alternate sign, 0.9..1), 0 over the limit, 0 broken
+size 128: 54 tests, worst 3.60e-05 of 1e-04 (inner halves cancel, 0.9..1), 0 over the limit, 0 broken
+size 256: 54 tests, worst 3.59e-04 of 1e-03 (A in -1..-0.9, B in 0.9..1), 0 over the limit, 0 broken
+size 2048: 2 tests, worst 1.19e-07 of 2e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+size 2048: 2 tests, worst 1.62e-06 of 2e-03 (2^63.5, rows of B in sign pattern + + - -), 0 over the limit, 0 broken
+size 512: 54 tests, worst 6.82e-04 of 1e-03 (constants 1/3 and 0.7), 0 over the limit, 0 broken
+size 0: 648 tests, worst 3.48e-05 of 1e-04 (row bias + small noise, both signs), 0 over the limit, 0 broken
+layout 0: 3 hints, 1536 pages, 0 in A, B, C, 0 foreign
+layout 1: 3 hints, 1536 pages, 0 in A, B, C, 0 foreign
+layout 2: 3 hints, 1536 pages, 0 in A, B, C, 0 foreign
+size 2048: 3 tests, worst 1.01e-03 of 2e-03 (corner block of A 3000 times larger), 0 over the limit, 0 broken
+layout 0: 3 hints, 3072 pages, 0 in A, B, C, 0 foreign
+layout 1: 3 hints, 3072 pages, 0 in A, B, C, 0 foreign
+layout 2: 3 hints, 3072 pages, 0 in A, B, C, 0 foreign
+size 512: 100 memory layouts, 0 with a hint for foreign pages
+size 256: 200 memory layouts, 0 with a hint for foreign pages
+layout 0: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+layout 1: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+layout 2: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+layout 0: 13 hints, 17408 pages, 5120 in A, B, C, 0 foreign
+size 2048: 10 memory layouts, 0 with a hint for foreign pages
+layout 1: 13 hints, 17408 pages, 5120 in A, B, C, 0 foreign
+layout 2: 11 hints, 16384 pages, 4096 in A, B, C, 0 foreign
+size 1024: 30 memory layouts, 0 with a hint for foreign pages
+size 1024: 54 tests, worst 9.76e-04 of 2e-03 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+size 2048: 54 tests, worst 1.45e-03 of 2e-03 (1e15), 0 over the limit, 0 broken
+all passed: 94 jobs

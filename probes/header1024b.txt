@@ -1,0 +1,7 @@
+/* AutoPrize N = 1024 by coderyaz856 (MIT). Built on entry #40974 by CedarloopDataAI, itself on coroutinely #40207 and SohaibAli9 #37799: their arithmetic, layout, tile orders, prefetches and passes are kept, and the guard's limits too. New here:
+ * no tile applies the row and column corrections of the paired products any more. A record per buffer (COR) follows the sums of the products and is added once, when a finished quarter is copied to C.
+ * Storing products without corrections comes from kamenlevi's 256 leaf (#34571); here it covers all 343 products of the call. The guard's largest sums are noted in the same pass.
+ * The one-time huge page hint for the caller's A, B and C comes with #40207 (idea: saatvik-viniak #34635, #38717).
+ * Earlier work this rests on, all MIT: CedarloopDataAI #40974, coroutinely #40207, SohaibAli9 #37799 (tile orders, last pair in plain FMA), Violet_Turner #35386 (#34581), SohaibAli9 #34438 (buffer places, C on half lines, FP64 fallback; #26133, #26112, #25181, #24440), kamenlevi #31375 (sparse basis,
+ * no combining pass inside the 512 products, sweeps, guard), tcb_dna #28125 (recursive packed layout at 2048, rolling tiles timed inside whole calls), Lexovian #28809 (streamed B sums), saatvik-viniak #28741,
+ * #26208, #24976, #30721, #29739, isultanov #25025, tugay #23870, zmtrx #17645, Praveen #31744, Alerdd #33802, Fieldnote Research #30364. */

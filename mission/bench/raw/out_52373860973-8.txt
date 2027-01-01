@@ -1,0 +1,9 @@
+RES PAIR 8 ours_8_v2 lead_01_35554_RouteLark +1.869 0.054 11170
+RES PAIR 8 ours_8_v2 ours_8_v3 +40.919 0.011 11170
+RES PAIR 8 ours_8_v2 ours_8_v4 +45.503 0.007 11170
+RES PAIR 8 ours_8_v3 ours_8_v2 -40.919 0.013 11170
+RES PAIR 8 ours_8_v3 lead_01_35554_RouteLark -38.763 0.036 11170
+RES PAIR 8 ours_8_v3 ours_8_v4 +4.597 0.011 11170
+RES PAIR 8 ours_8_v4 ours_8_v2 -45.503 0.006 11170
+RES PAIR 8 ours_8_v4 lead_01_35554_RouteLark -43.470 0.032 11170
+RES PAIR 8 ours_8_v4 ours_8_v3 -4.597 0.012 11170

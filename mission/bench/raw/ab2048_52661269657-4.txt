@@ -1,0 +1,5 @@
+model name	: AMD EPYC 7763 64-Core Processor
+RES PAIR 2048 ours_2048_v7 lead_01_40173_CedarloopDataAI -0.558 0.072 60
+RES PAIR 2048 ours_2048_v7 ours_2048_v6 -0.111 0.039 60
+RES PAIR 2048 ours_2048_v6 ours_2048_v7 +0.111 0.041 60
+RES PAIR 2048 ours_2048_v6 lead_01_40173_CedarloopDataAI -0.435 0.078 60

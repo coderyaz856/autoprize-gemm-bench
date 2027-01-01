@@ -1,0 +1,10 @@
+measured: block addition, ns per element: {'64x64 in 256': 0.119, '128x128 in 512': 0.136, '256x256 in 512': 0.213, '256x256 in 1024': 0.214, '512x512 in 1024': 0.209, '512x512 in 2048': 0.23, '1024x1024 in 2048': 0.349}
+measured: whole products, ms: {256: 0.251, 512: 1.86, 1024: 13.806, 2048: 97.892}
+512: leaves 1.76 ms, additions as separate passes 0.21 ms, fitted phi 0.48 (sums cost 5.3% of the product)
+   alternative basis: +1.18% with separate basis passes, +0.00% if they fuse as well as the sums do  (+ = slower)
+1024: leaves 12.32 ms, additions as separate passes 2.30 ms, fitted phi 0.65 (sums cost 10.7% of the product)
+   alternative basis: +0.26% with separate basis passes, -0.59% if they fuse as well as the sums do  (+ = slower)
+   4x4 with 48 products: pays off only below about 191 additions per level (two Winograd levels cost 1.48 ms of sums, one product fewer saves 0.25 ms)
+2048: leaves 86.26 ms, additions as separate passes 22.87 ms, fitted phi 0.51 (sums cost 11.9% of the product)
+   alternative basis: +0.22% with separate basis passes, -1.06% if they fuse as well as the sums do  (+ = slower)
+   4x4 with 48 products: pays off only below about 254 additions per level (two Winograd levels cost 6.01 ms of sums, one product fewer saves 1.76 ms)

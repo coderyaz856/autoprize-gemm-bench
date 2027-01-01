@@ -1,0 +1,8 @@
+size 2048: 69 tests, worst 1.56e-03 of 2e-03 (uniform -1000..1000), 0 over the limit, 0 broken
+size 2048: 69 tests, worst 1.59e-03 of 2e-03 (1e-15), 0 over the limit, 0 broken
+size 2048: 54 tests, worst 1.57e-03 of 2e-03 (1e15), 0 over the limit, 0 broken
+rect size 2048: 60 tests, worst 28% of the limit, 0 over, 0 broken
+layout 0: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+layout 1: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+layout 2: 54 hints, 123904 pages, 21504 in A, B, C, 0 foreign
+size 2048: 10 memory layouts, 0 with a hint for foreign pages

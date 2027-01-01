@@ -1,0 +1,36 @@
+name: zen3-timing
+on:
+  workflow_dispatch:
+    inputs:
+      sizes: { description: "sizes, comma separated (empty = all)", default: "" }
+      rounds: { description: "rounds per entry", default: "9" }
+      match: { description: "only entries whose name matches this pattern", default: "" }
+      ref: { description: "branch with the entries to time", default: "main" }
+permissions: { contents: read }
+jobs:
+  time:
+    strategy:
+      fail-fast: false
+      matrix: { slot: [1, 2, 3, 4, 5, 6, 7, 8] }
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - name: keep only Zen 3 machines
+        id: cpu
+        run: |
+          lscpu | grep -E 'Model name|L2|L3'
+          if grep -qE 'model name.*EPYC 7[0-9A-Z]*3 ' /proc/cpuinfo; then echo zen3=yes >> "$GITHUB_OUTPUT"; else echo "not Zen 3, nothing to time here"; fi
+      - uses: actions/checkout@v4
+        if: steps.cpu.outputs.zen3 == 'yes'
+        with: { persist-credentials: false, ref: "${{ inputs.ref }}" }
+      - uses: actions/checkout@v4
+        if: steps.cpu.outputs.zen3 == 'yes'
+        with: { persist-credentials: false, ref: leaders, path: lead }
+      - name: time all entries
+        if: steps.cpu.outputs.zen3 == 'yes'
+        env: { SIZES: "${{ inputs.sizes }}", ROUNDS: "${{ inputs.rounds }}", MATCH: "${{ inputs.match }}" }
+        run: |
+          cp -r lead/entries/. entries/
+          python3 -m venv v && v/bin/pip -q install scipy-openblas32
+          export OPENBLAS_LIB=$(ls v/lib/python3*/site-packages/scipy_openblas32/lib/libscipy_openblas.so)
+          python3 harness/run_all.py ${SIZES:+--sizes $SIZES} ${MATCH:+--match "$MATCH"} --rounds "$ROUNDS"

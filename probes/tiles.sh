@@ -1,0 +1,4 @@
+#!/bin/bash
+# Tile passes only (64: three, 32: six): what do the seams between tiles cost, and does moving operations across them help? 192 cycles per 64 tile and 96 per 32 tile would be the limit of the multiply units.
+export REFCHK=1; T=$(mktemp -d); g++ -O2 -march=znver3 -w probes/ssa.cpp -o $T/ssa -ldl; cp probes/graphs/t*.txt $T/; cd $T; E=$((SECONDS + ${SECS:-360}))
+for q in "1 64" "3 32"; do set -- $q; (b=9999; B=; while [ $SECONDS -lt $E ]; do taskset -c $1 ./ssa $2 @t$2.txt - 0 ${TURN:-60} $RANDOM - $B > o$1 2>&1; grep "start:\|best:" o$1 | cut -c1-140 | sed "s/^/RES $2 /"; v=$(grep -o 'best: [0-9.]*' o$1 | cut -d' ' -f2); if awk "BEGIN{exit !(${v:-9999} < $b)}"; then b=$v; grep '^ORDER' o$1 | cut -d' ' -f2- > best$1; B=best$1; fi; done; echo "RES ORD t$2 $b $(cat best$1)") > r$1 & done; wait; cat r1 r3

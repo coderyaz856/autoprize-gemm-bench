@@ -1,0 +1,4 @@
+#!/bin/bash
+# 23 cubed: the leader's loop unrolled, all groups changed alike; one seed per physical core, in turns of 75 s from the best so far.
+T=$(mktemp -d); g++ -O2 -march=znver3 -w probes/ssa.cpp -o $T/ssa -ldl; for i in 01 02 03; do gcc -O3 -march=native -ffast-math -fno-math-errno -funroll-loops -shared -fPIC -w $(ls lead/entries/0/lead_${i}_*.c) -o $T/lead$i.so; done; cp probes/graphs/c23_loop.txt $T/; cd $T; E=$((SECONDS + ${SECS:-900}))
+for c in 1 3; do (b=9999; B=; while [ $SECONDS -lt $E ]; do taskset -c $c ./ssa 23 @c23_loop.txt - 0 75 $RANDOM ./lead0$((1 + RANDOM % 3)).so $B > o$c 2>&1; grep "start:\|leader:\|best:" o$c | cut -c1-140 | sed "s/^/RES $c /"; v=$(grep -o 'best: [0-9.]*' o$c | cut -d' ' -f2); if awk "BEGIN{exit !(${v:-9999} < $b)}"; then b=$v; grep '^ORDER' o$c | cut -d' ' -f2- > best$c; B=best$c; fi; done; echo "RES ORD 23 $b $(cat best$c)") > r$c & done; wait; cat r1 r3

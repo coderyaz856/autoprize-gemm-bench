@@ -1,0 +1,10 @@
+RES PAIR 8 ours_8_v2 n8_pc +54.763 0.116 2862
+RES PAIR 8 ours_8_v2 lead_01_35554_RouteLark +1.704 0.173 2862
+RES PAIR 8 ours_8_v2 n8_pa +38.270 0.205 2862
+RES PAIR 8 n8_pc ours_8_v2 -54.763 0.116 2862
+RES PAIR 8 n8_pc lead_01_35554_RouteLark -52.415 0.098 2862
+RES PAIR 8 n8_pc n8_pa -16.980 0.043 2862
+RES PAIR 8 n8_pa ours_8_v2 -38.270 0.200 2862
+RES PAIR 8 n8_pa n8_pc +16.980 0.041 2862
+RES PAIR 8 n8_pa lead_01_35554_RouteLark -35.706 0.092 2862
+RES SHAPE general_pc vs ours_0_v2 -76.06 -27.03 -26.66 -0.33 -0.17 -0.02 +0.02 -0.05 -0.01 -0.04 +0.03 -0.11 geomean -10.734 1908

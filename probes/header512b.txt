@@ -1,0 +1,4 @@
+/* AutoPrize N = 512 by coderyaz856 (MIT). Built on entry #38717 by saatvik-viniak: arithmetic, layout, order of products and tiles are kept, results are bit-identical on ordinary inputs. New here:
+ * a second check, KM and big_sums, sends inputs whose entries lean one way to the FP64 tile: the base entry misses the accuracy limit there, by up to 10 times (the idea of checking the largest sums is kamenlevi's, #31375);
+ * where and when lines are fetched ahead, the gaps between work buffers, some loop unrolling and code places were searched again by timing whole products on Zen 3; 10 settings differ.
+ * Credits of the earlier entries follow, all MIT. */

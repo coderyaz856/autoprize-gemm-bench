@@ -1,0 +1,4 @@
+__pycache__/
+*.so
+results.json
+table.txt

@@ -1,0 +1,19 @@
+name: fetch-leaders
+on:
+  workflow_dispatch:
+    inputs:
+      top: { description: "public entries per board", default: "3" }
+permissions: { contents: write }
+jobs:
+  leaders:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 harness/fetch_leaders.py --top ${{ inputs.top }}
+      - name: keep a copy of the public sources on the leaders branch
+        run: |
+          git config user.name coderyaz856
+          git config user.email 90158594+coderyaz856@users.noreply.github.com
+          git checkout -q --orphan leaders && git rm -rq --cached . && git add -f board.json entries/*/lead_*.c
+          git commit -qm "Public leaders $(date -u +%F\ %H:%M)" && git push -qf origin leaders

@@ -1,0 +1,28 @@
+model name	: AMD EPYC 7763 64-Core Processor
+NT1 SUMPASS cold W best_ms 1.1053 mean_ms 1.1286
+NT1 SUMPASS cold K best_ms 0.8710 mean_ms 0.8899
+NT1 SUMPASS cold W3 best_ms 0.8528 mean_ms 0.8850
+NT1 SUMPASS cold K4 best_ms 1.1093 mean_ms 1.1235
+ST1 SUMPASS cold W best_ms 0.9491 mean_ms 1.0125
+ST1 SUMPASS cold K best_ms 0.8292 mean_ms 0.8754
+ST1 SUMPASS cold W3 best_ms 0.8244 mean_ms 0.8759
+ST1 SUMPASS cold K4 best_ms 0.9593 mean_ms 1.0057
+CALL2048 1 98407400.000
+NT2 SUMPASS cold W best_ms 1.1033 mean_ms 1.1379
+NT2 SUMPASS cold K best_ms 0.8516 mean_ms 0.8728
+NT2 SUMPASS cold W3 best_ms 0.8492 mean_ms 0.8685
+NT2 SUMPASS cold K4 best_ms 1.1113 mean_ms 1.1337
+ST2 SUMPASS cold W best_ms 0.9766 mean_ms 1.0223
+ST2 SUMPASS cold K best_ms 0.8358 mean_ms 0.8816
+ST2 SUMPASS cold W3 best_ms 0.8501 mean_ms 0.8833
+ST2 SUMPASS cold K4 best_ms 0.9821 mean_ms 1.0147
+CALL2048 2 97861402.000
+NT3 SUMPASS cold W best_ms 1.0953 mean_ms 1.1222
+NT3 SUMPASS cold K best_ms 0.8434 mean_ms 0.8726
+NT3 SUMPASS cold W3 best_ms 0.8419 mean_ms 0.8747
+NT3 SUMPASS cold K4 best_ms 1.0980 mean_ms 1.1198
+ST3 SUMPASS cold W best_ms 0.9515 mean_ms 1.0018
+ST3 SUMPASS cold K best_ms 0.8166 mean_ms 0.8681
+ST3 SUMPASS cold W3 best_ms 0.8281 mean_ms 0.8610
+ST3 SUMPASS cold K4 best_ms 0.9441 mean_ms 0.9968
+CALL2048 3 97574977.000

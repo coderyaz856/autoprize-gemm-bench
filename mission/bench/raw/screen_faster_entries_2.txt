@@ -1,0 +1,22 @@
+verify_nomem 32__lead_10_45009_Akemi.so 32 1 :: size 32: 54 tests, worst 1.21e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+verify 32__lead_10_45009_Akemi.so 32 rect :: rect size 32: 60 tests, worst 8% of the limit, 0 over, 0 broken
+verify 32__lead_10_45009_Akemi.so 32 100 :: size 32: 5400 tests, worst 2.79e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+HOLDOUT=1 verify 32__lead_10_45009_Akemi.so 32 100 :: size 32: 5400 tests, worst 2.28e-05 of 1e-04 (random constants + noise, 0.1..1), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 0 10 :: size 256: 100 tests, worst 3.59e-04 of 1e-03 (A in -1..-0.9, B in 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 10 20 :: size 256: 100 tests, worst 4.04e-04 of 1e-03 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 30 40 :: size 256: 100 tests, worst 3.71e-04 of 1e-03 (quadrant signs, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 20 30 :: size 256: 100 tests, worst 1.73e-04 of 1e-03 (rank 2, positive), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 50 60 :: size 256: 40 tests, worst 7.71e-07 of 1e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+verify 256__lead_08_35341_isultanov.so 256 10 40 50 :: size 256: 100 tests, worst 1.05e-03 of 1e-03 (row bias + small noise, both signs), 1 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 0 10 :: size 256: 100 tests, worst 3.59e-04 of 1e-03 (A in -1..-0.9, B in 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 10 20 :: size 256: 100 tests, worst 4.04e-04 of 1e-03 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 30 40 :: size 256: 100 tests, worst 3.71e-04 of 1e-03 (quadrant signs, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 40 50 :: size 256: 100 tests, worst 1.05e-03 of 1e-03 (row bias + small noise, both signs), 1 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 20 30 :: size 256: 100 tests, worst 1.73e-04 of 1e-03 (rank 2, positive), 0 over the limit, 0 broken
+verify 256__lead_09_41934_CedarloopDataAI.so 256 10 50 60 :: size 256: 40 tests, worst 7.71e-07 of 1e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 0 10 :: size 256: 100 tests, worst 3.59e-04 of 1e-03 (A in -1..-0.9, B in 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 10 20 :: size 256: 100 tests, worst 4.04e-04 of 1e-03 (checkerboard sign, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 30 40 :: size 256: 100 tests, worst 3.71e-04 of 1e-03 (quadrant signs, 0.9..1), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 20 30 :: size 256: 100 tests, worst 1.73e-04 of 1e-03 (rank 2, positive), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 50 60 :: size 256: 40 tests, worst 7.71e-07 of 1e-03 (exponents spread over 2^-60..2^60), 0 over the limit, 0 broken
+verify 256__lead_03_34749_SohaibAli9.so 256 10 40 50 :: size 256: 100 tests, worst 1.05e-03 of 1e-03 (row bias + small noise, both signs), 1 over the limit, 0 broken
