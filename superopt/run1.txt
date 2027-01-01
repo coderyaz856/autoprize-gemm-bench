@@ -1,0 +1,7 @@
+groups per accumulator found by A* (loads amortized), Pareto front of (fma, add):
+  1 k-steps: 1 fma + 0 add (a+b sums), exact, load load fma
+  2 k-steps: 1 fma + 2 add (a+b sums), exact, load load load load add add fma
+  2 k-steps: 2 fma + 0 add (a+b sums), exact, load load load load fma fma
+  3 k-steps: 3 fma + 0 add (a+b sums), exact, load load load load load load fma fma fma
+  4 k-steps: 4 fma + 0 add (a+b sums), exact, load load load load load load load load fma fma fma fma
+best mix: 50% groups (1, 1, 0) and 50% groups (2, 1, 2) (k-steps, fma, add): 24.00 products per cycle, 1.500 x the FMA-only bound
